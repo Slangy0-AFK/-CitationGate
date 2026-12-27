@@ -1,4 +1,4 @@
-# Deterministic RAG Governor
+# -CitationGate
 
 Deterministic RAG Governor fixes unchecked AI search answers: it controls retrieval, checks answers against sources, reuses cached results, and records an audit trail before a response is released.
 

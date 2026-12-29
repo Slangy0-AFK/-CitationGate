@@ -1,8 +1,8 @@
-# Deterministic RAG Governor
+# CitationGate
 
-Deterministic RAG Governor fixes unchecked AI search answers: it controls retrieval, checks answers against sources, reuses cached results, and records an audit trail before a response is released.
+CitationGate fixes unchecked AI search answers: it controls retrieval, checks answers against sources, reuses cached results, and records an audit trail before a response is released.
 
-Deterministic RAG Governor is a lightweight request-governance layer for AI agents that use document retrieval and answer generation. It evaluates agent identity, request quality, repetition, budget, source alignment, cache eligibility, and audit requirements before releasing a response.
+CitationGate is a lightweight request-governance layer for AI agents that use document retrieval and answer generation. It evaluates agent identity, request quality, repetition, budget, source alignment, cache eligibility, and audit requirements before releasing a response.
 
 ## Core capabilities
 
@@ -68,7 +68,7 @@ A request passes identity, query, and rate checks, then uses a matching cached r
 
 MIT.
 
-## Integration with the AI Reliability & Operations Framework
+## Integration with ProofGate Core
 
 **System role:** Evidence retrieval and grounding.
 
@@ -76,4 +76,4 @@ Provides retrieval, source-alignment checks, cache handling, usage accounting, a
 
 **Connection contract:** A Python or authenticated HTTP adapter submits the query and source context and returns retrieved evidence, decision status, and audit reference.
 
-The central integration guide and module inventory are maintained in the [AI Reliability & Operations Framework](https://github.com/Slangy0-AFK/AI-Reliability-Operations-Framework). Each repository retains its own source, version history, and release process.
+The central integration guide and module inventory are maintained in the [ProofGate Core](https://github.com/Slangy0-AFK/AI-Reliability-Operations-Framework). Each repository retains its own source, version history, and release process.

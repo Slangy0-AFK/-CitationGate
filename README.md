@@ -64,6 +64,18 @@ The implementation uses a local SQLite database and is suited to single-node dep
 
 A request passes identity, query, and rate checks, then uses a matching cached result or retrieves source text and proceeds to generation. The answer is released when it meets the configured source-overlap rules; otherwise the caller receives a hold reason. Every decision is recorded in the audit log.
 
+## Independence check
+
+Grounding proves an answer matches its sources. It does not prove the
+sources are independent. The `independence/` module checks that next
+question: build a graph of sources and their derivation edges (who
+copied or cited whom), and every claim is graded by how many *root
+origins* its backers trace to. Many backers, one root — the
+common-mode failure behind citation cascades — is flagged
+`COMMON_MODE`. Two or more independent roots grade `INDEPENDENT`; no
+backers grades `NO_EVIDENCE`. Independence of origin is not truth; it
+is the check that the evidence is not one voice repeated.
+
 ## License
 
 MIT.

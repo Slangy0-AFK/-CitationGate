@@ -74,7 +74,11 @@ origins* its backers trace to. Many backers, one root — the
 common-mode failure behind citation cascades — is flagged
 `COMMON_MODE`. Two or more independent roots grade `INDEPENDENT`; no
 backers grades `NO_EVIDENCE`. Independence of origin is not truth; it
-is the check that the evidence is not one voice repeated.
+is the check that the evidence is not one voice repeated. The release
+path is wired in `independence/gated_release.py`: an answer is
+released only when it is grounded AND its claim does not grade
+`COMMON_MODE`. The module carries 10 tests (7 independence, 3 gated
+release), all passing.
 
 ## License
 
